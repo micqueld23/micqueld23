@@ -2,7 +2,7 @@
 a more or less intermediate programmer and 16 year old, Grade 11 student of Dhirubhai Ambani International School residing in Mumbai, India.
 
 ## My prior programming experience includes:
-- 3 years as a programmer of FIRST Robotics Competition team #7539 Elev8 (2023-2026)
+- 4 years as a programmer of FIRST Robotics Competition team #7539 Elev8 (2023-2026)
   - Numerous accolades like Regional Winning Alliance x4 in 2025 and 2026
   - Command-based (subsystem-command) OOPS in Java, WPILib VSCode
   - Limelight Vision Processing, communication protocols like CAN, I2C, UART, among others
