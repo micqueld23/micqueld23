@@ -1,4 +1,4 @@
-### Hey there! I'm Micquel, 
+# Hey there! I'm Micquel, 
 a more or less intermediate programmer and 16 year old, Grade 11 student of Dhirubhai Ambani International School residing in Mumbai, India.
 
 ## My prior programming experience includes:
