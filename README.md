@@ -1,7 +1,7 @@
 # Hey there! I'm Micquel, 
 a more or less intermediate programmer and 16 year old, Grade 11 student of Dhirubhai Ambani International School residing in Mumbai, India.
 
-## My prior programming experience includes:
+## My prior programming experience
 - 4 years as a programmer of FIRST Robotics Competition team #7539 Elev8 (2023-2026)
   - Numerous accolades like Regional Winning Alliance x4 in 2025 and 2026
   - Command-based (subsystem-command) OOPS in Java, WPILib VSCode
